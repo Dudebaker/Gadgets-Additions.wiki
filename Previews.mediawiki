@@ -22,8 +22,6 @@
 ![Shutdown Control](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/451992a7-77f6-48da-bf21-79a56acda2b1)
 ![Shutdown Control opened](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/dedf1013-51be-48e1-8d4f-db082d7399e0)
 ![System Info](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/ea93ae45-4046-4767-b116-42ba6d9c7aeb)
-
-
 ![Usage Monitor](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6326a821-288c-4f9e-b39c-8aa093e623e3)
 ![Usage Monitor CPU](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/fd58dd41-2946-499f-8f17-7b82681536d8)
 ![Usage Monitor Custom](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/5b85451f-459e-413d-aa61-37fd9804c5a1)
@@ -32,6 +30,17 @@
 ![Usage Monitor IO-Write](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/c351f9cf-81c8-4979-8bd8-c2d7bbb8225c)
 ![Usage Monitor RAM](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/2c06bda9-ccab-4762-8212-f29c21ff3e4b)
 ![Usage Monitor VRAM](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/bae145a9-a954-4aaf-8d33-0447c17132c9)
+![Earthquakes](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/e4283e37-9bd1-4238-9b6d-af8bbc8417f8)
+![Earthquakes Entry](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/20dfc6bc-74c1-4665-a22d-4b780fd5f8a2)
+![Earthquakes Europe](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/f308eaf0-151a-4e36-b8c1-c8cf47b7afaf)
+![Earthquakes World](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/7248254a-9157-4037-8c5d-a45ec6cd63ec)
+![Gallery Unsplash](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/ee4d46e0-82c6-4ce9-afff-1035414a3266)
+![RSS Reader](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/2f59abf9-0dc9-4c75-9a25-445c3a26a8ad)
+![RSS Reader Alternative](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/bde7a745-01f4-4db4-a18c-72a9d2ccc4ca)
+![Search Web](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/ab2ddd9c-fc61-496f-b103-c9f615b7805d)
+![Cryptpcurrencies](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6970a820-8260-459e-9973-d3ad2534720a)
+![Currencies](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6e592577-43cc-44a6-8f5d-e15ec3da59f2)
+![Stocks](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/33f07e46-d69a-4fc8-a772-956f65ce0f40)
 
 
 
