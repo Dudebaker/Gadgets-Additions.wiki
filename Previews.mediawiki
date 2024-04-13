@@ -11,3 +11,28 @@
 ![Console](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/495f9ad9-8e86-4e0d-b6bf-12f9f12e2793)
 ![Gallery](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/87aab225-a655-45bc-a3e0-1b31c8dd29ef)
 ![HWiNFO Monitor](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/06275ed5-6b40-4da7-a6e5-494318b38d3e)
+![Keylocks](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/1e417b48-00ca-4426-a941-85baec92a383)
+![Launcher](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/077968f5-94f2-4517-9112-a8d0b01e4875)
+![Notes](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/8ca4089e-0eb1-4fab-9e1d-f134e0bb8dea)
+![Ping](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6447462d-018f-4e81-9653-b9f774f7d5d0)
+![Power Control](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/989d9f5e-dc1f-4504-8904-8656e4becc67)
+![Recycle Bin](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/4dc605da-ac98-4df9-8a76-61cf595214a5)
+![Search](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6812c414-d52a-4f13-89ba-96fffd9f2621)
+![Shortcuts](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/7950105d-63c1-4412-a6f1-696d4819ae7d)
+![Shutdown Control](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/451992a7-77f6-48da-bf21-79a56acda2b1)
+![Shutdown Control opened](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/dedf1013-51be-48e1-8d4f-db082d7399e0)
+![System Info](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/ea93ae45-4046-4767-b116-42ba6d9c7aeb)
+
+
+![Usage Monitor](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/6326a821-288c-4f9e-b39c-8aa093e623e3)
+![Usage Monitor CPU](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/fd58dd41-2946-499f-8f17-7b82681536d8)
+![Usage Monitor Custom](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/5b85451f-459e-413d-aa61-37fd9804c5a1)
+![Usage Monitor GPU](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/d6aec851-2537-4f3a-bc97-4e80730676bd)
+![Usage Monitor IO-Read](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/e1c9868b-824f-4e47-b0b3-436e1aaa3cf0)
+![Usage Monitor IO-Write](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/c351f9cf-81c8-4979-8bd8-c2d7bbb8225c)
+![Usage Monitor RAM](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/2c06bda9-ccab-4762-8212-f29c21ff3e4b)
+![Usage Monitor VRAM](https://github.com/Dudebaker/Gadgets-Additions/assets/2338122/bae145a9-a954-4aaf-8d33-0447c17132c9)
+
+
+
+
